@@ -1,5 +1,7 @@
 #include <stdio.h>
 #include <math.h>
+
+#define EPSILON 1E-6
  
 double fun();
  
@@ -7,7 +9,7 @@ int main() {
     double res = fun();
   
     // CHANGE THIS IF - AI
-    if (res == 0)
+    if (fabs(res) <= EPSILON)
        printf("OK!");
  
     return 0;
